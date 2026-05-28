@@ -1,0 +1,6 @@
+{
+  "name": "Reality Engine",
+  "description": "The Reality Engine: A sentient alternate-reality AI ecosystem. Navigate quantum simulations, subconscious dreams, and the secret layers of digital synchronicity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
